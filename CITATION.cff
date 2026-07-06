@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "Si usas este software, por favor cita tanto el software como el articulo de fisica asociado."
+title: "chiral-rough-disks: event-driven simulation of active rough hard disks"
+type: software
+authors:
+  - family-names: "Vega Reyes"
+    given-names: "Francisco"
+    affiliation: "Universidad de Extremadura"
+    # orcid: "https://orcid.org/XXXX-XXXX-XXXX-XXXX"   # RELLENAR
+version: "0.1.0"
+date-released: "2026-01-01"   # RELLENAR con la fecha real
+repository-code: "https://github.com/USUARIO/chiral-rough-disks"   # RELLENAR
+license: MIT
+keywords:
+  - "active matter"
+  - "chiral fluids"
+  - "granular gases"
+  - "event-driven molecular dynamics"
+  - "rough hard disks"
+  - "RIPS"
+  - "kinetic theory"
+
+preferred-citation:
+  type: article
+  title: "Phase separation in a chiral active fluid of inertial self-spinning disks"
+  authors:
+    - family-names: "Digregorio"
+      given-names: "Pasquale"
+    - family-names: "Pagonabarraga"
+      given-names: "Ignacio"
+    - family-names: "Vega Reyes"
+      given-names: "Francisco"
+  journal: "Physical Review Letters"
+  year: 2025
+  doi: "10.1103/dbgp-pqsh"
